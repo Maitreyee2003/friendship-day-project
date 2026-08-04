@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Friendship Day 💛</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- floating hearts live in the background, injected by script.js -->
+  <div class="floaties" id="floaties" aria-hidden="true"></div>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <p class="eyebrow">🧵 a little thread, tied just for you</p>
+    <h1 class="hero-title">Happy<br><span>Friendship Day</span></h1>
+    <p class="hero-sub">Every bracelet has a knot where it started.<br>This page is ours.</p>
+    <button class="btn-pop" id="popBtn">✨ Send Some Love</button>
+  </header>
+
+  <!-- bracelet thread divider -->
+  <div class="divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+      <path d="M0,30 Q50,5 100,30 T200,30 T300,30 T400,30 T500,30 T600,30 T700,30 T800,30 T900,30 T1000,30 T1100,30 T1200,30"
+            fill="none" stroke="var(--coral)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M0,30 Q50,55 100,30 T200,30 T300,30 T400,30 T500,30 T600,30 T700,30 T800,30 T900,30 T1000,30 T1100,30 T1200,30"
+            fill="none" stroke="var(--sky)" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+    </svg>
+    <div class="beads" id="beadRow"></div>
+  </div>
+
+  <!-- ================= REASONS ================= -->
+  <section class="reasons">
+    <p class="eyebrow center">the knots that hold it together</p>
+    <h2 class="section-title center">Why We're Friends</h2>
+    <p class="section-sub center">Tap a card to turn it over 👇</p>
+
+    <div class="card-grid">
+      <div class="flip-card" tabindex="0">
+        <div class="flip-inner">
+          <div class="flip-front tape-1"><span class="icon">☎️</span><p>3 a.m. calls</p></div>
+          <div class="flip-back">You always pick up. Every single time, no matter the hour.</div>
+        </div>
+      </div>
+      <div class="flip-card" tabindex="0">
+        <div class="flip-inner">
+          <div class="flip-front tape-2"><span class="icon">🤣</span><p>Inside jokes</p></div>
+          <div class="flip-back">We have a whole language nobody else understands. Not even us, sometimes.</div>
+        </div>
+      </div>
+      <div class="flip-card" tabindex="0">
+        <div class="flip-inner">
+          <div class="flip-front tape-4"><span class="icon">🫶</span><p>No judgement zone</p></div>
+          <div class="flip-back">I can show up as the messiest version of myself and you never once flinch.</div>
+        </div>
+      </div>
+      <div class="flip-card" tabindex="0">
+        <div class="flip-inner">
+          <div class="flip-front tape-6"><span class="icon">🧭</span><p>Always in my corner</p></div>
+          <div class="flip-back">Good days or bad, you're the first person I want to tell.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider flip" aria-hidden="true">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+      <path d="M0,30 Q50,5 100,30 T200,30 T300,30 T400,30 T500,30 T600,30 T700,30 T800,30 T900,30 T1000,30 T1100,30 T1200,30"
+            fill="none" stroke="var(--yellow)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M0,30 Q50,55 100,30 T200,30 T300,30 T400,30 T500,30 T600,30 T700,30 T800,30 T900,30 T1000,30 T1100,30 T1200,30"
+            fill="none" stroke="var(--mint)" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+    </svg>
+  </div>
+
+  <!-- ================= WISH GENERATOR ================= -->
+  <section class="wishes">
+    <p class="eyebrow center">need the words? we've got you</p>
+    <h2 class="section-title center">Pull a Wish</h2>
+    <div class="wish-jar">
+      <p id="wishText" class="wish-text">Click the jar to shake out a friendship wish ✨</p>
+      <button class="btn-jar" id="wishBtn">🫙 Shake the Jar</button>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+      <path d="M0,30 Q50,5 100,30 T200,30 T300,30 T400,30 T500,30 T600,30 T700,30 T800,30 T900,30 T1000,30 T1100,30 T1200,30"
+            fill="none" stroke="var(--sky)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M0,30 Q50,55 100,30 T200,30 T300,30 T400,30 T500,30 T600,30 T700,30 T800,30 T900,30 T1000,30 T1100,30 T1200,30"
+            fill="none" stroke="var(--coral)" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+    </svg>
+  </div>
+
+  <!-- ================= CARD MAKER ================= -->
+  <section class="maker">
+    <p class="eyebrow center">make it yours</p>
+    <h2 class="section-title center">Build a Card for Them</h2>
+
+    <div class="maker-wrap">
+      <div class="maker-form">
+        <label for="toName">Their name</label>
+        <input type="text" id="toName" placeholder="e.g. Aditi" maxlength="24">
+
+        <label for="fromName">Your name</label>
+        <input type="text" id="fromName" placeholder="e.g. You" maxlength="24">
+
+        <label for="msg">Your message</label>
+        <textarea id="msg" rows="4" maxlength="180" placeholder="Write something only they'd understand..."></textarea>
+
+        <label>Card color</label>
+        <div class="theme-swatches" id="themeSwatches">
+          <button class="swatch swatch-peach active" data-theme="peach" aria-label="Peach theme"></button>
+          <button class="swatch swatch-lilac" data-theme="lilac" aria-label="Lilac theme"></button>
+          <button class="swatch swatch-mint" data-theme="mint" aria-label="Mint theme"></button>
+          <button class="swatch swatch-sky" data-theme="sky" aria-label="Sky theme"></button>
+        </div>
+
+        <label>Add stickers <span class="hint">(tap a sticker to place it, tap a placed sticker to remove it)</span></label>
+        <div class="sticker-picker">
+          <button class="sticker-btn" data-sticker="🌸">🌸</button>
+          <button class="sticker-btn" data-sticker="⭐">⭐</button>
+          <button class="sticker-btn" data-sticker="🦋">🦋</button>
+          <button class="sticker-btn" data-sticker="🎀">🎀</button>
+          <button class="sticker-btn" data-sticker="💫">💫</button>
+          <button class="sticker-btn" data-sticker="🍬">🍬</button>
+          <button class="sticker-btn" data-sticker="🌈">🌈</button>
+          <button class="sticker-btn" data-sticker="🧸">🧸</button>
+        </div>
+
+        <button class="btn-pop small" id="downloadBtn">⬇️ Save Card as Image</button>
+      </div>
+
+      <div class="card-preview" id="cardPreview" data-theme="peach">
+        <div class="preview-tape">🧵</div>
+        <div class="preview-dots" aria-hidden="true"></div>
+        <p class="preview-to">To <span id="prevTo">Friend</span>,</p>
+        <p class="preview-msg" id="prevMsg">Write something above and watch it appear here!</p>
+        <p class="preview-from">— <span id="prevFrom">You</span> 🎈</p>
+        <div class="sticker-layer" id="stickerLayer"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <p>made with 🧵 and a little chaos, for the people who stayed.</p>
+    <p class="footer-small">Happy Friendship Day, with love from Maitreye 💛</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
